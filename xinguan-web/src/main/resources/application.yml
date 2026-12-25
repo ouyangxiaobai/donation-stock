@@ -1,0 +1,24 @@
+server:
+  port: 8989
+  address: 127.0.0.1
+spring:
+  datasource:
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+    url: jdbc:mysql://127.0.0.1:3306/yqwz?useUnicode=true&characterEncoding=UTF-8&useSSL=false&serverTimezone=Asia/Shanghai
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    druid:
+      stat-view-servlet:
+        enabled: false
+mybatis:
+  mapper-locations: classpath:mapper/*/*Mapper.xml
+  type-aliases-package: com.coderman.common.model
+  configuration:
+    map-underscore-to-camel-case: true
+fdfs:
+  resHost: http://127.0.0.1
+  storagePort: 23000
+  connect-timeout: 1000
+  so-timeout: 1500
+  tracker-list:
+    - 127.0.0.1:22122
